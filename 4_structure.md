@@ -1,0 +1,1 @@
+File structure above represents the surgical minimum to ship PoliteBot in 24 hours while maintaining just enough separation to debug webhooks and cron jobs without cognitive overhead.
